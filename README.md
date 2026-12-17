@@ -99,6 +99,11 @@ Both talk to the arm via **pymycobot** (Elephant Robotics' Python SDK) over dire
 - [x] Add the pymycobot hardware-deployment scripts (direct serial/socket control)
 - [ ] Wrap the pymycobot hardware interface in an actual ROS2 node (currently direct SDK calls only — this would be new work, not a repackage)
 
+## Related projects
+- [Thesis: Jerk-constrained optimal-time trajectory planning](https://github.com/tanyas-builds/Differentiable-Jerk-Constrained-Optimal-Time-Trajectory-Planning-for-Robotic-Systems)
+- [MoveIt2 jerk bridge](https://github.com/tanyas-builds/Moveit2-jerk-bridge): applies the thesis planner to MoveIt2 trajectories
+- [IK Visualiser](https://github.com/tanyas-builds/Inverse-Kinematics-Visualiser): interactive inverse kinematics demo
+
 ## Related Publications
 
 - **T. Chinyai** (lead author), L. Tan, M. Yao. "Time-Optimal Trajectory Planning for Robotic Manipulators with Differentiable Jerk Minimization." *IEEE UEMCON 2025.*
